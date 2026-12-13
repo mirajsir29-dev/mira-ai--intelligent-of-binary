@@ -1,0 +1,2 @@
+MIRA AI V5 QUICK START
+Extract ZIP > replace app.py and requirements.txt in GitHub repo root > Commit > Streamlit existing app > Reboot. Crypto uses Binance public data. FX/Gold/Silver requires Twelve Data key. Demo first. No OTC or broker automation.
